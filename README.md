@@ -54,3 +54,7 @@ That's the minimal version. Before running this for real: The details below appl
 **Account & key**
 
 **Edtech DNS Cutover Typescript:** Create a key at the [Infrai console](https://infrai.cc) — one wallet for AI, email, storage and more, each a plain REST call. Managing credit and limits: https://docs.infrai.cc.
+
+## Further reading
+
+- [Support Console Controls Against Accidental DNS Zone Deletion Through Customer Consent](docs/support-console-controls-against-accidental-dns-z-nrhtzz.md)
